@@ -1,0 +1,36 @@
+{
+  "name": "voice-summarizer-bot",
+  "version": "1.0.0",
+  "description": "Privacy-focused Telegram bot that transcribes and summarizes voice messages using 100% local AI models",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "pm2": "pm2 start bot.js --name voice-bot",
+    "logs": "pm2 logs voice-bot",
+    "status": "pm2 status"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "voice",
+    "transcription",
+    "summarization",
+    "whisper",
+    "ollama",
+    "local",
+    "privacy",
+    "ai"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/voice-summarizer-bot.git"
+  }
+}
