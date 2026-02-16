@@ -14,7 +14,7 @@ A privacy-focused and self-hosted Telegram bot that transcribes and summarizes v
 
 - **Transcription**: [whisper-ctranslate2](https://github.com/Softcatala/whisper-ctranslate2) (Faster Whisper implementation)
 - **Summarization**: [Ollama](https://ollama.com) with Qwen 2.5 1.5B model
-- **Bot Framework**: [Telegraf](https://telegraf.js.org/) (Node.js)
+- **Bot Framework**: [Telegram]
 - **Runtime**: Node.js 20+
 
 ## 🚀 Quick Start (Local)
